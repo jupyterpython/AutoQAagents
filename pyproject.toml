@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "autoqaagents"
+version = "0.1.0"
+description = "Core Metadata Agents framework for automated QA"
+authors = ["Your Name <your.email@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+langchain = "*"
+openai = "*"
+numpy = "*"
+pandas = "*"
+scikit-learn = "*"
+
+[tool.poetry.dev-dependencies]
+pytest = "*"
+black = "*"
+pylint = "*"
+
+[tool.pytest.ini_options]
+addopts = "--no-cov-on-fail"
+filterwarnings = [
+    "ignore::pytest.PytestCollectionWarning",
+]
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

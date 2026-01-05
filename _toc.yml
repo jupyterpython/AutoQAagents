@@ -1,0 +1,21 @@
+# Table of Contents for Jupyter Book
+# See https://jupyterbook.org/structure/toc.html
+
+format: jb-book
+root: README
+
+parts:
+  - caption: "Data Structures & Algorithms (CLRS)"
+    chapters:
+      - file: notebooks/dsa_clrs/01_getting_started
+      - file: notebooks/dsa_clrs/02_asymptotic_notation
+      - file: notebooks/dsa_clrs/03_divide_and_conquer
+
+  - caption: "Cryptopals Challenges"
+    chapters:
+      - file: notebooks/cryptopals/set1_basics
+      - file: notebooks/cryptopals/set2_block_crypto
+      - file: notebooks/cryptopals/set3_block_stream_crypto
+      - file: notebooks/cryptopals/set4_stream_crypto
+      - file: notebooks/cryptopals/set5_diffie_hellman
+

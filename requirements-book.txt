@@ -1,0 +1,4 @@
+# Requirements for building Jupyter Book
+jupyter-book>=1.0.0
+sphinx-book-theme>=1.0.0
+

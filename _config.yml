@@ -1,0 +1,54 @@
+# Jupyter Book Configuration
+# See https://jupyterbook.org/customize/config.html
+
+title: "DSA & Cryptography Notebooks"
+author: "jupyterpython.com"
+logo: ""  # Add path to logo image if you have one
+
+# Force re-execution of notebooks on each build
+execute:
+  execute_notebooks: 'off'  # 'off' to use cached outputs, 'auto' to re-run
+
+# Parse and render settings
+parse:
+  myst_enable_extensions:
+    - amsmath
+    - colon_fence
+    - deflist
+    - dollarmath
+    - html_admonition
+    - html_image
+    - linkify
+    - replacements
+    - smartquotes
+    - substitution
+
+# HTML-specific settings
+html:
+  favicon: ""
+  use_issues_button: true
+  use_repository_button: true
+  use_edit_page_button: true
+  home_page_in_navbar: true
+  baseurl: ""  # Will be set by GitHub Pages
+
+# Repository settings (update with your GitHub username)
+repository:
+  url: https://github.com/jupyterpython/AutoQAagents
+  path_to_book: ""
+  branch: main
+
+# Launch button settings
+launch_buttons:
+  notebook_interface: "classic"
+  binderhub_url: ""
+  colab_url: "https://colab.research.google.com"
+
+# Sphinx configuration
+sphinx:
+  config:
+    html_theme: "sphinx_book_theme"
+    html_theme_options:
+      navigation_with_keys: true
+      show_toc_level: 2
+
